@@ -15,11 +15,11 @@
     "assets": "node scripts/generate-assets.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource-variable/geist": "^5.3.0",
     "@fontsource-variable/jetbrains-mono": "^5.3.0",
     "@tailwindcss/vite": "^4.3.4",
-    "astro": "^7.4.7",
+    "astro": "^7.4.14",
     "tailwindcss": "^4.3.4"
   },
   "devDependencies": {
