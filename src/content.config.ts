@@ -14,6 +14,8 @@ const projects = defineCollection({
     domain: z.enum(['neuro', 'ai', 'bridge']).default('bridge'),
     repo: z.string().optional(),
     demo: z.string().optional(),
+    /** Product or company website */
+    website: z.string().optional(),
     year: z.union([z.number(), z.string()]).optional(),
     featured: z.boolean().default(false),
     /** Bento size on the home page */

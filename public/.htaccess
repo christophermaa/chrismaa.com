@@ -20,6 +20,9 @@ ErrorDocument 404 /404.html
   RewriteRule ^cv(/.*)?$ / [L,R=301]
   RewriteRule ^cv\.pdf$ / [L,R=301]
 
+  # Nuromie was renamed Nuuro
+  RewriteRule ^projects/nuromie/?$ /projects/nuuro/ [L,R=301]
+
   # Never serve the deploy branch's git metadata
   RewriteRule (^|/)\.git - [F,L]
 </IfModule>

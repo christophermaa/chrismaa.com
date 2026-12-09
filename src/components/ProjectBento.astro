@@ -41,6 +41,11 @@ const domainLabel = { neuro: 'neuroscience', ai: 'artificial intelligence', brid
                 <span class="read mono" aria-hidden="true">
                   read more →
                 </span>
+                {p.data.website && (
+                  <a class="repo mono" href={p.data.website} target="_blank" rel="noopener">
+                    {p.data.website.replace(/^https?:\/\//, '')} ↗
+                  </a>
+                )}
                 {p.data.repo && (
                   <a class="repo mono" href={p.data.repo} target="_blank" rel="noopener">
                     code ↗
