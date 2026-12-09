@@ -22,6 +22,7 @@ const d = project.data;
       <div class="tags">{d.tags.map((t) => <span class="tag">{t}</span>)}</div>
       <div class="links">
         {d.repo && <a class="btn btn-primary" href={d.repo} target="_blank" rel="noopener">View code ↗</a>}
+        {d.website && <a class="btn btn-primary" href={d.website} target="_blank" rel="noopener">Visit {d.website.replace(/^https?:\/\//, '')} ↗</a>}
         {d.demo && <a class="btn glass glass-hover" href={d.demo} target="_blank" rel="noopener">Live demo ↗</a>}
       </div>
     </header>

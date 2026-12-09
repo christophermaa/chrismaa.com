@@ -29,10 +29,10 @@ export const experience: Milestone[] = [
   },
   {
     period: '2026 — now',
-    title: 'Co-founder',
-    org: 'Nuromie',
+    title: 'Co-founder & CEO',
+    org: 'Nuuro',
     kind: 'venture',
-    summary: 'Brain-sensing wearable paired with a companion AI. Leading the technical concept and product roadmap.',
+    summary: 'Building Arc, a behind-the-ear EEG wearable with a private, on-device AI companion for everyday mental health. European and privacy-first.',
   },
   {
     period: '2026',
